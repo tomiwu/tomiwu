@@ -29,10 +29,12 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 <!-- START:featured -->
 | | |
 |---|---|
-| <a href="https://github.com/tomiwu/meeseeks"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=meeseeks&theme=github_dark&hide_border=true" alt="meeseeks" /></a> | **[meeseeks](https://github.com/tomiwu/meeseeks)**<br/>Mr. Meeseeks style task bot (fan project)<br/>`Scala` · ⭐ 0<br/><sub>last push 2026-11-07</sub> |
-| <a href="https://github.com/tomiwu/crap4s"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=crap4s&theme=github_dark&hide_border=true" alt="crap4s" /></a> | **[crap4s](https://github.com/tomiwu/crap4s)**<br/>CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI)<br/>`Scala` · ⭐ 0<br/><sub>last push 2026-10-24</sub> |
-| <a href="https://github.com/tomiwu/mowa"><b>📦 mowa</b></a> | **[mowa](https://github.com/tomiwu/mowa)**<br/>On-device Polish/English dictation keyboard for iOS (Swift/SwiftUI)<br/>`Swift` · ⭐ 0<br/><sub>last push 2026-10-22</sub> |
-| <a href="https://github.com/tomiwu/praca-u-podstaw"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=praca-u-podstaw&theme=github_dark&hide_border=true" alt="praca-u-podstaw" /></a> | **[praca-u-podstaw](https://github.com/tomiwu/praca-u-podstaw)**<br/>Oddolna platforma polskich projektów open source<br/>⭐ 0<br/><sub>last push 2026-10-19</sub> |
+| <a href="https://github.com/tomiwu/gosciniec-uniejow-www"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=gosciniec-uniejow-www&theme=github_dark&hide_border=true" alt="gosciniec-uniejow-www" /></a> | **[gosciniec-uniejow-www](https://github.com/tomiwu/gosciniec-uniejow-www)**<br/>Website for Gosciniec Uniejow hotel (Phase 1: static site, SEO, accessibility)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-11-30</sub> |
+| <a href="https://github.com/tomiwu/ai-reception"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=ai-reception&theme=github_dark&hide_border=true" alt="ai-reception" /></a> | **[ai-reception](https://github.com/tomiwu/ai-reception)**<br/>AI reception: detect guests who wait at a reception desk and send a Telegram alert.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-11-30</sub> |
+| <a href="https://github.com/tomiwu/cemetery-run-demo"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=cemetery-run-demo&theme=github_dark&hide_border=true" alt="cemetery-run-demo" /></a> | **[cemetery-run-demo](https://github.com/tomiwu/cemetery-run-demo)**<br/>Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-11-30</sub> |
+| <a href="https://github.com/tomiwu/kamery-narciarskie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=kamery-narciarskie&theme=github_dark&hide_border=true" alt="kamery-narciarskie" /></a> | **[kamery-narciarskie](https://github.com/tomiwu/kamery-narciarskie)**<br/>Ski resort webcams in Poland, Czechia and Slovakia (personal use)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-11-30</sub> |
+| <a href="https://github.com/tomiwu/kamery-narciarskie-demo"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=kamery-narciarskie-demo&theme=github_dark&hide_border=true" alt="kamery-narciarskie-demo" /></a> | **[kamery-narciarskie-demo](https://github.com/tomiwu/kamery-narciarskie-demo)**<br/>Demo build of kamery-narciarskie (ski resort webcams, personal project)<br/>`HTML` · ⭐ 0<br/><sub>last push 2026-11-29</sub> |
+| <a href="https://github.com/tomiwu/gosciniec-sylwester-gra"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=gosciniec-sylwester-gra&theme=github_dark&hide_border=true" alt="gosciniec-sylwester-gra" /></a> | **[gosciniec-sylwester-gra](https://github.com/tomiwu/gosciniec-sylwester-gra)**<br/>NYE 2026/2027 promo game for hotel Gosciniec Uniejow<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-11-27</sub> |
 <!-- END:featured -->
 
 #### 🔒 Private automation
@@ -73,11 +75,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/Scala-60.7%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Swift-28.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/TypeScript-7.8%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-2.2%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Dockerfile-1.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-81.5%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/HTML-7.0%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/CSS-3.6%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/PLpgSQL-3.0%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-2.5%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
 
@@ -88,15 +90,16 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [Live Worker adapter for Pekko Cluster remote work (#67)](https://github.com/tomiwu/meeseeks/pull/81) | `tomiwu/meeseeks` | 2026-11-07 |
-| 🟣 merged | [README Quick start and docs/RUNNING.md (#66)](https://github.com/tomiwu/meeseeks/pull/80) | `tomiwu/meeseeks` | 2026-11-07 |
-| 🟣 merged | [Sandcastle loop: retry gh calls on timeout (#61)](https://github.com/tomiwu/meeseeks/pull/79) | `tomiwu/meeseeks` | 2026-11-07 |
-| 🟣 merged | [Ban Thread.sleep except in test fakes; enforce it in CI (#70)](https://github.com/tomiwu/meeseeks/pull/78) | `tomiwu/meeseeks` | 2026-11-07 |
-| 🟣 merged | [Drop Scala 3.9.0; test only Scala 3.10.0 (#71)](https://github.com/tomiwu/meeseeks/pull/77) | `tomiwu/meeseeks` | 2026-11-06 |
+| 🟢 open | [#92: Widen the /kontakt/ desktop columns and bring /pokoje/ LCP to 2200 ms or less](https://github.com/tomiwu/gosciniec-uniejow-www/pull/94) | `tomiwu/gosciniec-uniejow-www` | 2026-11-30 |
+| 🟣 merged | [#31: Cost guard: motion gate and LLM rate limit](https://github.com/tomiwu/ai-reception/pull/53) | `tomiwu/ai-reception` | 2026-11-30 |
+| 🟣 merged | [#90: Serve the Lighthouse CI build over HTTPS and HTTP/2](https://github.com/tomiwu/gosciniec-uniejow-www/pull/93) | `tomiwu/gosciniec-uniejow-www` | 2026-11-30 |
+| 🟣 merged | [#11: Zone occupancy from labels (debounce) and ReceptionState](https://github.com/tomiwu/ai-reception/pull/52) | `tomiwu/ai-reception` | 2026-11-30 |
+| 🟣 merged | [#89: Fill the empty right half of /kontakt/ on desktop and bring /pokoje/ LCP under 2200 ms](https://github.com/tomiwu/gosciniec-uniejow-www/pull/91) | `tomiwu/gosciniec-uniejow-www` | 2026-11-30 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
 <!-- START:releases -->
+- **cemetery-run-demo** [asset-sources-v1](https://github.com/tomiwu/cemetery-run-demo/releases/tag/asset-sources-v1) — 2026-11-26
 - **crap4s** [v0.2.1](https://github.com/tomiwu/crap4s/releases/tag/v0.2.1) — 2026-10-23
 - **crap4s** [v0.2.0](https://github.com/tomiwu/crap4s/releases/tag/v0.2.0) — 2026-10-23
 - **crap4s** [v0.1.0](https://github.com/tomiwu/crap4s/releases/tag/v0.1.0) — 2026-10-20
@@ -104,10 +107,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
-- [**meeseeks**](https://github.com/tomiwu/meeseeks) · `Scala` — Mr. Meeseeks style task bot (fan project) _(last push 2026-11-07)_
-- [**crap4s**](https://github.com/tomiwu/crap4s) · `Scala` — CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI) _(last push 2026-10-24)_
-- [**mowa**](https://github.com/tomiwu/mowa) · `Swift` — On-device Polish/English dictation keyboard for iOS (Swift/SwiftUI) _(last push 2026-10-22)_
-- [**praca-u-podstaw**](https://github.com/tomiwu/praca-u-podstaw) — Oddolna platforma polskich projektów open source _(last push 2026-10-19)_
+- [**gosciniec-uniejow-www**](https://github.com/tomiwu/gosciniec-uniejow-www) · `TypeScript` — Website for Gosciniec Uniejow hotel (Phase 1: static site, SEO, accessibility) _(last push 2026-11-30)_
+- [**ai-reception**](https://github.com/tomiwu/ai-reception) · `TypeScript` — AI reception: detect guests who wait at a reception desk and send a Telegram alert. _(last push 2026-11-30)_
+- [**cemetery-run-demo**](https://github.com/tomiwu/cemetery-run-demo) · `TypeScript` — Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies. _(last push 2026-11-30)_
+- [**kamery-narciarskie**](https://github.com/tomiwu/kamery-narciarskie) · `TypeScript` — Ski resort webcams in Poland, Czechia and Slovakia (personal use) _(last push 2026-11-30)_
+- [**kamery-narciarskie-demo**](https://github.com/tomiwu/kamery-narciarskie-demo) · `HTML` — Demo build of kamery-narciarskie (ski resort webcams, personal project) _(last push 2026-11-29)_
 <!-- END:active-repos -->
 
 ## 📊 Stats
