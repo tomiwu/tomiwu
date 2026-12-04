@@ -29,12 +29,12 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 <!-- START:featured -->
 | | |
 |---|---|
+| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-04</sub> |
+| <a href="https://github.com/tomiwu/cemetery-run-demo"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=cemetery-run-demo&theme=github_dark&hide_border=true" alt="cemetery-run-demo" /></a> | **[cemetery-run-demo](https://github.com/tomiwu/cemetery-run-demo)**<br/>Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-03</sub> |
+| <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers for school and after-school activity apps.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-03</sub> |
 | <a href="https://github.com/tomiwu/ai-reception"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=ai-reception&theme=github_dark&hide_border=true" alt="ai-reception" /></a> | **[ai-reception](https://github.com/tomiwu/ai-reception)**<br/>AI reception: detect guests who wait at a reception desk and send a Telegram alert.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-03</sub> |
-| <a href="https://github.com/tomiwu/adventofcode-2026"><b>📦 adventofcode-2026</b></a> | **[adventofcode-2026](https://github.com/tomiwu/adventofcode-2026)**<br/>_No description yet._<br/>`Scala` · ⭐ 0<br/><sub>last push 2026-12-02</sub> |
-| <a href="https://github.com/tomiwu/cemetery-run-demo"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=cemetery-run-demo&theme=github_dark&hide_border=true" alt="cemetery-run-demo" /></a> | **[cemetery-run-demo](https://github.com/tomiwu/cemetery-run-demo)**<br/>Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-02</sub> |
+| <a href="https://github.com/tomiwu/adventofcode-2026"><b>📦 adventofcode-2026</b></a> | **[adventofcode-2026](https://github.com/tomiwu/adventofcode-2026)**<br/>_No description yet._<br/>`Scala` · ⭐ 0<br/><sub>last push 2026-12-03</sub> |
 | <a href="https://github.com/tomiwu/gosciniec-uniejow-www"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=gosciniec-uniejow-www&theme=github_dark&hide_border=true" alt="gosciniec-uniejow-www" /></a> | **[gosciniec-uniejow-www](https://github.com/tomiwu/gosciniec-uniejow-www)**<br/>Website for Gosciniec Uniejow hotel (Phase 1: static site, SEO, accessibility)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-11-30</sub> |
-| <a href="https://github.com/tomiwu/kamery-narciarskie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=kamery-narciarskie&theme=github_dark&hide_border=true" alt="kamery-narciarskie" /></a> | **[kamery-narciarskie](https://github.com/tomiwu/kamery-narciarskie)**<br/>Ski resort webcams in Poland, Czechia and Slovakia (personal use)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-11-30</sub> |
-| <a href="https://github.com/tomiwu/kamery-narciarskie-demo"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=kamery-narciarskie-demo&theme=github_dark&hide_border=true" alt="kamery-narciarskie-demo" /></a> | **[kamery-narciarskie-demo](https://github.com/tomiwu/kamery-narciarskie-demo)**<br/>Demo build of kamery-narciarskie (ski resort webcams, personal project)<br/>`HTML` · ⭐ 0<br/><sub>last push 2026-11-29</sub> |
 <!-- END:featured -->
 
 #### 🔒 Private automation
@@ -75,11 +75,10 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-83.6%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/HTML-5.8%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-3.1%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/CSS-2.8%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-2.0%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-86.1%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-6.3%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-2.5%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/CSS-1.8%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
 
@@ -90,11 +89,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [#71: Telegram: separate recipients for guest alerts and label review](https://github.com/tomiwu/ai-reception/pull/84) | `tomiwu/ai-reception` | 2026-12-03 |
-| 🟣 merged | [Loop image: C toolchain and Rust (#37)](https://github.com/tomiwu/ai-reception/pull/83) | `tomiwu/ai-reception` | 2026-12-03 |
-| 🟣 merged | [#60: Switch to the local model, with the LLM as a low-confidence fallback](https://github.com/tomiwu/ai-reception/pull/82) | `tomiwu/ai-reception` | 2026-12-03 |
-| 🟣 merged | [#41: Bar app core: client API connection with reconnect, alert state machine, snapshot and feedback (tests with a fake service)](https://github.com/tomiwu/ai-reception/pull/81) | `tomiwu/ai-reception` | 2026-12-02 |
-| 🟣 merged | [#32: Zombies climb into a slow hearse: inside counter, penalty, shake off](https://github.com/tomiwu/cemetery-run-demo/pull/47) | `tomiwu/cemetery-run-demo` | 2026-12-02 |
+| 🟢 open | [firmware: HTTP server, mDNS and API](https://github.com/tomiwu/xmas-tree-leds/pull/52) | `tomiwu/xmas-tree-leds` | 2026-12-04 |
+| 🟣 merged | [firmware: WS2811 output with RMT and render task](https://github.com/tomiwu/xmas-tree-leds/pull/51) | `tomiwu/xmas-tree-leds` | 2026-12-04 |
+| 🟣 merged | [web: phone control page](https://github.com/tomiwu/xmas-tree-leds/pull/50) | `tomiwu/xmas-tree-leds` | 2026-12-04 |
+| 🟣 merged | [tools/mock-server: engine and page on a laptop](https://github.com/tomiwu/xmas-tree-leds/pull/49) | `tomiwu/xmas-tree-leds` | 2026-12-04 |
+| 🟣 merged | [tree-core: power limiter and safety](https://github.com/tomiwu/xmas-tree-leds/pull/48) | `tomiwu/xmas-tree-leds` | 2026-12-04 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -107,11 +106,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
+- [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-04)_
+- [**cemetery-run-demo**](https://github.com/tomiwu/cemetery-run-demo) · `TypeScript` — Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies. _(last push 2026-12-03)_
+- [**automations**](https://github.com/tomiwu/automations) · `TypeScript` _(last push 2026-12-03)_
 - [**ai-reception**](https://github.com/tomiwu/ai-reception) · `TypeScript` — AI reception: detect guests who wait at a reception desk and send a Telegram alert. _(last push 2026-12-03)_
-- [**adventofcode-2026**](https://github.com/tomiwu/adventofcode-2026) · `Scala` _(last push 2026-12-02)_
-- [**cemetery-run-demo**](https://github.com/tomiwu/cemetery-run-demo) · `TypeScript` — Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies. _(last push 2026-12-02)_
-- [**gosciniec-uniejow-www**](https://github.com/tomiwu/gosciniec-uniejow-www) · `TypeScript` — Website for Gosciniec Uniejow hotel (Phase 1: static site, SEO, accessibility) _(last push 2026-11-30)_
-- [**kamery-narciarskie**](https://github.com/tomiwu/kamery-narciarskie) · `TypeScript` — Ski resort webcams in Poland, Czechia and Slovakia (personal use) _(last push 2026-11-30)_
+- [**adventofcode-2026**](https://github.com/tomiwu/adventofcode-2026) · `Scala` _(last push 2026-12-03)_
 <!-- END:active-repos -->
 
 ## 📊 Stats
