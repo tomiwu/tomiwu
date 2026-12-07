@@ -29,8 +29,8 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 <!-- START:featured -->
 | | |
 |---|---|
-| <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-06</sub> |
-| <a href="https://github.com/tomiwu/opinie-goscie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=opinie-goscie&theme=github_dark&hide_border=true" alt="opinie-goscie" /></a> | **[opinie-goscie](https://github.com/tomiwu/opinie-goscie)**<br/>Guest feedback page for Gosciniec Uniejow (QR code, 1-5 stars, multilingual)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-06</sub> |
+| <a href="https://github.com/tomiwu/opinie-goscie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=opinie-goscie&theme=github_dark&hide_border=true" alt="opinie-goscie" /></a> | **[opinie-goscie](https://github.com/tomiwu/opinie-goscie)**<br/>Guest feedback page for Gosciniec Uniejow (QR code, 1-5 stars, multilingual)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-07</sub> |
+| <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-07</sub> |
 | <a href="https://github.com/tomiwu/ai-reception"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=ai-reception&theme=github_dark&hide_border=true" alt="ai-reception" /></a> | **[ai-reception](https://github.com/tomiwu/ai-reception)**<br/>AI reception: detect guests who wait at a reception desk and send a Telegram alert.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-06</sub> |
 | <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-06</sub> |
 | <a href="https://github.com/tomiwu/cemetery-run-demo"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=cemetery-run-demo&theme=github_dark&hide_border=true" alt="cemetery-run-demo" /></a> | **[cemetery-run-demo](https://github.com/tomiwu/cemetery-run-demo)**<br/>Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-05</sub> |
@@ -75,11 +75,12 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-71.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-21.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-2.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/JavaScript-1.5%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-1.1%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-69.4%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-20.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Kotlin-3.4%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-1.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-1.5%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/JavaScript-1.4%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
 
@@ -90,11 +91,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [#14: Privacy guards: expand redaction and no-storage tests](https://github.com/tomiwu/call-filter/pull/21) | `tomiwu/call-filter` | 2026-12-06 |
-| 🟣 merged | [#10: Receiver: accept and store answers (node:sqlite, CORS, rate limit)](https://github.com/tomiwu/opinie-goscie/pull/25) | `tomiwu/opinie-goscie` | 2026-12-06 |
-| 🟣 merged | [#8: Default dialer role request and settings screen](https://github.com/tomiwu/call-filter/pull/20) | `tomiwu/call-filter` | 2026-12-06 |
-| 🟣 merged | [#3: Core domain model: call kinds, decisions, transcript](https://github.com/tomiwu/call-filter/pull/19) | `tomiwu/call-filter` | 2026-12-06 |
-| 🟣 merged | [#8: Private form for 1-3 stars with consent and honeypot](https://github.com/tomiwu/opinie-goscie/pull/24) | `tomiwu/opinie-goscie` | 2026-12-06 |
+| 🟣 merged | [#14: QR codes for the places](https://github.com/tomiwu/opinie-goscie/pull/29) | `tomiwu/opinie-goscie` | 2026-12-07 |
+| 🟣 merged | [#12: Telegram pass notifier edge](https://github.com/tomiwu/call-filter/pull/29) | `tomiwu/call-filter` | 2026-12-07 |
+| 🟣 merged | [#11: Mic listen + Vosk offline STT edge](https://github.com/tomiwu/call-filter/pull/28) | `tomiwu/call-filter` | 2026-12-07 |
+| 🟣 merged | [#12: Retention purge, delete on request and receiver run guide](https://github.com/tomiwu/opinie-goscie/pull/28) | `tomiwu/opinie-goscie` | 2026-12-07 |
+| 🟣 merged | [#10: Greeting player (speaker) and placeholder WAV asset](https://github.com/tomiwu/call-filter/pull/27) | `tomiwu/call-filter` | 2026-12-07 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -107,8 +108,8 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
-- [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-06)_
-- [**opinie-goscie**](https://github.com/tomiwu/opinie-goscie) · `TypeScript` — Guest feedback page for Gosciniec Uniejow (QR code, 1-5 stars, multilingual) _(last push 2026-12-06)_
+- [**opinie-goscie**](https://github.com/tomiwu/opinie-goscie) · `TypeScript` — Guest feedback page for Gosciniec Uniejow (QR code, 1-5 stars, multilingual) _(last push 2026-12-07)_
+- [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-07)_
 - [**ai-reception**](https://github.com/tomiwu/ai-reception) · `TypeScript` — AI reception: detect guests who wait at a reception desk and send a Telegram alert. _(last push 2026-12-06)_
 - [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-06)_
 - [**cemetery-run-demo**](https://github.com/tomiwu/cemetery-run-demo) · `TypeScript` — Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies. _(last push 2026-12-05)_
