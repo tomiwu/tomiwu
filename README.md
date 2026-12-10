@@ -75,11 +75,12 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-68.8%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-15.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Kotlin-9.5%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-65.4%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-16.3%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Kotlin-11.3%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/Shell-2.5%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/JavaScript-1.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/JavaScript-1.4%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-1.2%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
 
@@ -90,11 +91,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [web: map import reads the pixel count from the tree and shows plain result messages (#122, #123)](https://github.com/tomiwu/xmas-tree-leds/pull/124) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
-| 🟣 merged | [tree-core: wifi command, Wi-Fi state and IP in /api/state (#120)](https://github.com/tomiwu/xmas-tree-leds/pull/121) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
-| 🟣 merged | [Fix crash on every incoming call: register the call-end callback with the main looper](https://github.com/tomiwu/call-filter/pull/87) | `tomiwu/call-filter` | 2026-12-09 |
-| 🟣 merged | [Stop the screening when the call ends; log why the in-call capture gives zeros](https://github.com/tomiwu/call-filter/pull/86) | `tomiwu/call-filter` | 2026-12-09 |
-| 🟣 merged | [#78: Add the BlackHole real-mic scripts to the repo](https://github.com/tomiwu/call-filter/pull/85) | `tomiwu/call-filter` | 2026-12-09 |
+| 🟣 merged | [docs: program language reference, API and glossary; test that the documented programs compile (#134)](https://github.com/tomiwu/xmas-tree-leds/pull/146) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
+| 🟣 merged | [kody/choinka: sign with a host name](https://github.com/tomiwu/xmas-tree-leds/pull/145) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
+| 🟣 merged | [remote: send a program through the Kody relay: prog on the allow list, longer commands, prog in the status frame (#133)](https://github.com/tomiwu/xmas-tree-leds/pull/144) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
+| 🟣 merged | [#50: Fork: cut-over, remove the old :app, update CI and docs](https://github.com/tomiwu/call-filter/pull/101) | `tomiwu/call-filter` | 2026-12-09 |
+| 🟣 merged | [tree-web: check_program and Preview::program; host preview tool prog_preview (#132)](https://github.com/tomiwu/xmas-tree-leds/pull/143) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
