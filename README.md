@@ -29,12 +29,12 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 <!-- START:featured -->
 | | |
 |---|---|
-| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-09</sub> |
-| <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-09</sub> |
+| <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
+| <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
+| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
+| <a href="https://github.com/tomiwu/ai-reception"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=ai-reception&theme=github_dark&hide_border=true" alt="ai-reception" /></a> | **[ai-reception](https://github.com/tomiwu/ai-reception)**<br/>AI reception: detect guests who wait at a reception desk and send a Telegram alert.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
 | <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers for school and after-school activity apps.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-08</sub> |
-| <a href="https://github.com/tomiwu/ai-reception"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=ai-reception&theme=github_dark&hide_border=true" alt="ai-reception" /></a> | **[ai-reception](https://github.com/tomiwu/ai-reception)**<br/>AI reception: detect guests who wait at a reception desk and send a Telegram alert.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-08</sub> |
 | <a href="https://github.com/tomiwu/opinie-goscie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=opinie-goscie&theme=github_dark&hide_border=true" alt="opinie-goscie" /></a> | **[opinie-goscie](https://github.com/tomiwu/opinie-goscie)**<br/>Guest feedback page for Gosciniec Uniejow (QR code, 1-5 stars, multilingual)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-07</sub> |
-| <a href="https://github.com/tomiwu/cemetery-run-demo"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=cemetery-run-demo&theme=github_dark&hide_border=true" alt="cemetery-run-demo" /></a> | **[cemetery-run-demo](https://github.com/tomiwu/cemetery-run-demo)**<br/>Low-poly 3D browser game: drive a hearse through a cemetery and stop cartoon zombies.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-05</sub> |
 <!-- END:featured -->
 
 #### 🔒 Private automation
@@ -75,12 +75,12 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-65.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-16.3%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Kotlin-11.3%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-2.5%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/JavaScript-1.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-1.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-55.7%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-21.6%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Kotlin-13.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-4.0%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-2.7%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/JavaScript-1.3%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
 
@@ -91,11 +91,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [docs: program language reference, API and glossary; test that the documented programs compile (#134)](https://github.com/tomiwu/xmas-tree-leds/pull/146) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
-| 🟣 merged | [kody/choinka: sign with a host name](https://github.com/tomiwu/xmas-tree-leds/pull/145) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
-| 🟣 merged | [remote: send a program through the Kody relay: prog on the allow list, longer commands, prog in the status frame (#133)](https://github.com/tomiwu/xmas-tree-leds/pull/144) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
-| 🟣 merged | [#50: Fork: cut-over, remove the old :app, update CI and docs](https://github.com/tomiwu/call-filter/pull/101) | `tomiwu/call-filter` | 2026-12-09 |
-| 🟣 merged | [tree-web: check_program and Preview::program; host preview tool prog_preview (#132)](https://github.com/tomiwu/xmas-tree-leds/pull/143) | `tomiwu/xmas-tree-leds` | 2026-12-09 |
+| 🟣 merged | [lens-core: local config file with secret-safe types](https://github.com/tomiwu/mirage-lens/pull/32) | `tomiwu/mirage-lens` | 2026-12-10 |
+| 🟣 merged | [#105: Fork: calls from the dial pad do not start (hard-coded org.fossify.phone package)](https://github.com/tomiwu/call-filter/pull/121) | `tomiwu/call-filter` | 2026-12-10 |
+| 🟣 merged | [lens-app: overlay painter and status bar](https://github.com/tomiwu/mirage-lens/pull/31) | `tomiwu/mirage-lens` | 2026-12-10 |
+| 🟣 merged | [Text effects: scroll mode with direction and spin](https://github.com/tomiwu/xmas-tree-leds/pull/169) | `tomiwu/xmas-tree-leds` | 2026-12-10 |
+| 🟣 merged | [Add the text layout controls to the control page](https://github.com/tomiwu/xmas-tree-leds/pull/168) | `tomiwu/xmas-tree-leds` | 2026-12-10 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -109,11 +109,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
-- [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-09)_
-- [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-09)_
+- [**mirage-lens**](https://github.com/tomiwu/mirage-lens) · `Rust` — Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus). _(last push 2026-12-10)_
+- [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-10)_
+- [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-10)_
+- [**ai-reception**](https://github.com/tomiwu/ai-reception) · `TypeScript` — AI reception: detect guests who wait at a reception desk and send a Telegram alert. _(last push 2026-12-10)_
 - [**automations**](https://github.com/tomiwu/automations) · `TypeScript` _(last push 2026-12-08)_
-- [**ai-reception**](https://github.com/tomiwu/ai-reception) · `TypeScript` — AI reception: detect guests who wait at a reception desk and send a Telegram alert. _(last push 2026-12-08)_
-- [**opinie-goscie**](https://github.com/tomiwu/opinie-goscie) · `TypeScript` — Guest feedback page for Gosciniec Uniejow (QR code, 1-5 stars, multilingual) _(last push 2026-12-07)_
 <!-- END:active-repos -->
 
 ## 📊 Stats
