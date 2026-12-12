@@ -29,9 +29,9 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 <!-- START:featured -->
 | | |
 |---|---|
+| <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-12</sub> |
 | <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 1<br/><sub>last push 2026-12-11</sub> |
 | <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers for school and after-school activity apps.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
-| <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
 | <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
 | <a href="https://github.com/tomiwu/ai-reception"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=ai-reception&theme=github_dark&hide_border=true" alt="ai-reception" /></a> | **[ai-reception](https://github.com/tomiwu/ai-reception)**<br/>AI reception: detect guests who wait at a reception desk and send a Telegram alert.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
 | <a href="https://github.com/tomiwu/opinie-goscie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=opinie-goscie&theme=github_dark&hide_border=true" alt="opinie-goscie" /></a> | **[opinie-goscie](https://github.com/tomiwu/opinie-goscie)**<br/>Guest feedback page for Gosciniec Uniejow (QR code, 1-5 stars, multilingual)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-07</sub> |
@@ -75,11 +75,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-53.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-23.9%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Kotlin-12.6%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-4.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-2.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-52.3%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-23.7%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Kotlin-13.5%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-4.8%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-3.0%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/JavaScript-1.2%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
@@ -91,11 +91,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [docs: camera read-only rule allows the RTSP keepalive with no body](https://github.com/tomiwu/mirage-lens/pull/42) | `tomiwu/mirage-lens` | 2026-12-11 |
-| 🟣 merged | [Demo mode, end-to-end test with fakes, README usage](https://github.com/tomiwu/mirage-lens/pull/41) | `tomiwu/mirage-lens` | 2026-12-11 |
-| 🟣 merged | [Sandcastle loop: blueprint v0.4 model selection with a Cursor CLI fallback chain (#310)](https://github.com/tomiwu/automations/pull/311) | `tomiwu/automations` | 2026-12-11 |
-| 🟣 merged | [docs: record the loop fallback model order (blueprint v0.4)](https://github.com/tomiwu/call-filter/pull/125) | `tomiwu/call-filter` | 2026-12-11 |
-| 🟣 merged | [Loop: Cursor CLI fallback chain on a Claude limit (blueprint v0.4)](https://github.com/tomiwu/mirage-lens/pull/40) | `tomiwu/mirage-lens` | 2026-12-11 |
+| 🟢 open | [#66: Pass-through: the phone rings again for Tomasz](https://github.com/tomiwu/call-filter/pull/130) | `tomiwu/call-filter` | 2026-12-12 |
+| 🟣 merged | [#108: E2E: one command on the Mac (cold start to pass/fail table)](https://github.com/tomiwu/call-filter/pull/129) | `tomiwu/call-filter` | 2026-12-12 |
+| 🟣 merged | [#64: Screening: streaming decision loop with endpointer, partial results, timing log](https://github.com/tomiwu/call-filter/pull/128) | `tomiwu/call-filter` | 2026-12-11 |
+| 🟣 merged | [Wire the live RTSP source into the viewer window](https://github.com/tomiwu/mirage-lens/pull/44) | `tomiwu/mirage-lens` | 2026-12-11 |
+| 🟣 merged | [#106: Fork: remove the Fossify 'fake version' dialog](https://github.com/tomiwu/call-filter/pull/127) | `tomiwu/call-filter` | 2026-12-11 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -109,9 +109,9 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
+- [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-12)_
 - [**mirage-lens**](https://github.com/tomiwu/mirage-lens) · `Rust` — Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus). _(last push 2026-12-11)_
 - [**automations**](https://github.com/tomiwu/automations) · `TypeScript` _(last push 2026-12-11)_
-- [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-11)_
 - [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-10)_
 - [**ai-reception**](https://github.com/tomiwu/ai-reception) · `TypeScript` — AI reception: detect guests who wait at a reception desk and send a Telegram alert. _(last push 2026-12-10)_
 <!-- END:active-repos -->
