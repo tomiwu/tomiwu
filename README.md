@@ -29,8 +29,8 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 <!-- START:featured -->
 | | |
 |---|---|
+| <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-15</sub> |
 | <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-14</sub> |
-| <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>⭐ 0<br/><sub>last push 2026-12-14</sub> |
 | <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
 | <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers for school and after-school activity apps.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
 | <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
@@ -75,12 +75,12 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-49.1%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-24.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Kotlin-15.5%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-5.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-3.1%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/JavaScript-1.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-51.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-22.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Kotlin-14.5%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-5.1%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-3.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/JavaScript-1.1%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
 
@@ -91,11 +91,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [#138: E2E: full Mac run takes 1234 s, over the 720 s budget](https://github.com/tomiwu/call-filter/pull/144) | `tomiwu/call-filter` | 2026-12-14 |
-| 🟣 merged | [#137: E2E: mac-run.sh --ref gets an APK with the Vosk model; run.sh shows the full install error](https://github.com/tomiwu/call-filter/pull/143) | `tomiwu/call-filter` | 2026-12-14 |
-| 🟣 merged | [#134: E2E: incall_pass fails with no-hang-up-button after a pass (ring screen, not in-call screen)](https://github.com/tomiwu/call-filter/pull/142) | `tomiwu/call-filter` | 2026-12-13 |
-| 🟣 merged | [#133: E2E: screened_silent fails with ringtone-playing after a pass (pass-through rings for the owner)](https://github.com/tomiwu/call-filter/pull/141) | `tomiwu/call-filter` | 2026-12-13 |
-| 🟣 merged | [#136: E2E: mic phase hears no caller audio from BlackHole (peak 8, no transcript)](https://github.com/tomiwu/call-filter/pull/140) | `tomiwu/call-filter` | 2026-12-13 |
+| 🟣 merged | [#30: Visible hit line on a Guitar Hero style target row: a block reaches its pad when its note sounds](https://github.com/tomiwu/klawe-melodie/pull/31) | `tomiwu/klawe-melodie` | 2026-12-15 |
+| 🟣 merged | [#11: Remaining carols: Dzisiaj w Betlejem, Przybieżeli do Betlejem, Gdy śliczna Panna](https://github.com/tomiwu/klawe-melodie/pull/29) | `tomiwu/klawe-melodie` | 2026-12-14 |
+| 🟣 merged | [#10: Mode "Posłuchaj": the Roland plays the melody via MIDI out, blocks fall in sync (Web Audio fallback)](https://github.com/tomiwu/klawe-melodie/pull/28) | `tomiwu/klawe-melodie` | 2026-12-14 |
+| 🟣 merged | [#9: Mode "Znajdź kolor": any key of the correct colour in any octave](https://github.com/tomiwu/klawe-melodie/pull/27) | `tomiwu/klawe-melodie` | 2026-12-14 |
+| 🟣 merged | [#8: Mode "Poczekaj na mnie": exact key, highlighted, the music waits (default mode)](https://github.com/tomiwu/klawe-melodie/pull/26) | `tomiwu/klawe-melodie` | 2026-12-14 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -109,8 +109,8 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
+- [**klawe-melodie**](https://github.com/tomiwu/klawe-melodie) · `TypeScript` — Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols. _(last push 2026-12-15)_
 - [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-14)_
-- [**klawe-melodie**](https://github.com/tomiwu/klawe-melodie) — Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols. _(last push 2026-12-14)_
 - [**mirage-lens**](https://github.com/tomiwu/mirage-lens) · `Rust` — Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus). _(last push 2026-12-11)_
 - [**automations**](https://github.com/tomiwu/automations) · `TypeScript` _(last push 2026-12-11)_
 - [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-10)_
