@@ -29,11 +29,11 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 <!-- START:featured -->
 | | |
 |---|---|
+| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-17</sub> |
 | <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-17</sub> |
 | <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-14</sub> |
 | <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
 | <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers for school and after-school activity apps.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
-| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
 | <a href="https://github.com/tomiwu/ai-reception"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=ai-reception&theme=github_dark&hide_border=true" alt="ai-reception" /></a> | **[ai-reception](https://github.com/tomiwu/ai-reception)**<br/>AI reception: detect guests who wait at a reception desk and send a Telegram alert.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-10</sub> |
 <!-- END:featured -->
 
@@ -75,11 +75,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in my active repos <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-52.8%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-22.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Kotlin-14.3%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-5.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-3.1%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-53.5%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-22.3%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Kotlin-13.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-4.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-3.0%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/JavaScript-1.1%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
@@ -91,11 +91,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [#48: Two-octave straight-line computer keyboard layout (C4 to C6) with key hints](https://github.com/tomiwu/klawe-melodie/pull/51) | `tomiwu/klawe-melodie` | 2026-12-17 |
-| 🟣 merged | [#42: 3D bars, hit line and target zone with exact timing](https://github.com/tomiwu/klawe-melodie/pull/50) | `tomiwu/klawe-melodie` | 2026-12-16 |
-| 🟣 merged | [#41: Full-window 3D keyboard and lanes with a realistic look](https://github.com/tomiwu/klawe-melodie/pull/49) | `tomiwu/klawe-melodie` | 2026-12-16 |
-| 🟣 merged | [#45: Remove code comments with a ratchet lint rule, and reduce the docs](https://github.com/tomiwu/klawe-melodie/pull/47) | `tomiwu/klawe-melodie` | 2026-12-16 |
-| 🟣 merged | [#40: Match the 3D key colours to the on-screen keyboard](https://github.com/tomiwu/klawe-melodie/pull/46) | `tomiwu/klawe-melodie` | 2026-12-16 |
+| 🟣 merged | [firmware: note command for the piano game, and CORS for the game origin](https://github.com/tomiwu/xmas-tree-leds/pull/173) | `tomiwu/xmas-tree-leds` | 2026-12-17 |
+| 🟣 merged | [Loop: add the model fallback chain (project-blueprint v0.4)](https://github.com/tomiwu/xmas-tree-leds/pull/171) | `tomiwu/xmas-tree-leds` | 2026-12-17 |
+| 🟣 merged | [#36: Check fingers with the laptop camera at each note, light enough for weak devices](https://github.com/tomiwu/klawe-melodie/pull/58) | `tomiwu/klawe-melodie` | 2026-12-17 |
+| 🟣 merged | [#56: Choose the fingering method per game: one hand with look-ahead, two hands in turn, or none](https://github.com/tomiwu/klawe-melodie/pull/57) | `tomiwu/klawe-melodie` | 2026-12-17 |
+| 🟣 merged | [#43: Right hand, finger numbers and pad feedback in the full 3D scene, with a performance check](https://github.com/tomiwu/klawe-melodie/pull/52) | `tomiwu/klawe-melodie` | 2026-12-17 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -109,11 +109,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
+- [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-17)_
 - [**klawe-melodie**](https://github.com/tomiwu/klawe-melodie) · `TypeScript` — Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols. _(last push 2026-12-17)_
 - [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-14)_
 - [**mirage-lens**](https://github.com/tomiwu/mirage-lens) · `Rust` — Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus). _(last push 2026-12-11)_
 - [**automations**](https://github.com/tomiwu/automations) · `TypeScript` _(last push 2026-12-11)_
-- [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-10)_
 <!-- END:active-repos -->
 
 ## 📊 Stats
