@@ -8,10 +8,10 @@
 
 ## 👋 About me
 
-I'm a **Scala developer with 12+ years of experience** building backend systems — asynchronous, concurrent and streaming services.
-Lately I build developer tooling for **Scala 3**, an on-device dictation app for **iOS**, and automations that run without servers.
-I'm into **functional programming** and strongly, statically typed languages — I like type-driven design and catching mistakes at compile time rather than in production. **ZIO** is my go-to effect library.
-I care about small reviewable changes, strict CI gates and code that is measurable, not just "working".
+I am a **Scala developer with 12+ years of experience** building backend systems — asynchronous, concurrent, and streaming services.
+Recent public projects include developer tooling for **Scala 3**, embedded and desktop software in **Rust**, an on-device dictation keyboard for **iOS**, and serverless **TypeScript** automations.
+I prefer **functional programming** and statically typed languages, with type-driven design that catches errors at compile time. **ZIO** is my primary effect library.
+I focus on small reviewable pull requests, strict CI gates, and measurable code quality.
 
 ## 🟢 Open to work
 
@@ -24,35 +24,29 @@ I care about small reviewable changes, strict CI gates and code that is measurab
 
 ## 🔨 Featured projects
 
-<sub>Generated automatically from my own active repositories (configure in <a href="profile.conf">profile.conf</a>).</sub>
+<sub>Generated automatically from active public repositories (configured in <a href="profile.conf">profile.conf</a>).</sub>
 
 <!-- START:featured -->
 | | |
 |---|---|
-| <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-19</sub> |
-| <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | **[automations](https://github.com/tomiwu/automations)**<br/>automations is a set of watchers for school and after-school activity apps.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-19</sub> |
-| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
-| <a href="https://github.com/tomiwu/e1003-firmware"><b>📦 e1003-firmware</b></a> | **[e1003-firmware](https://github.com/tomiwu/e1003-firmware)**<br/>e1003-firmware is Rust firmware for the Seeed reTerminal E1003, a 10.3 inch e-paper display (ESP32-S3, IT8951 controller, 1872x1404, 16 grey levels, touch).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
-| <a href="https://github.com/tomiwu/call-filter"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=call-filter&theme=github_dark&hide_border=true" alt="call-filter" /></a> | **[call-filter](https://github.com/tomiwu/call-filter)**<br/>Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data.<br/>`Kotlin` · ⭐ 0<br/><sub>last push 2026-12-14</sub> |
-| <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
+| <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | 📌 **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-19</sub> |
+| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | 📌 **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
+| <a href="https://github.com/tomiwu/e1003-firmware"><b>📦 e1003-firmware</b></a> | 📌 **[e1003-firmware](https://github.com/tomiwu/e1003-firmware)**<br/>Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch)<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
+| <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | 📌 **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-19</sub> |
+| <a href="https://github.com/tomiwu/crap4s"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=crap4s&theme=github_dark&hide_border=true" alt="crap4s" /></a> | 📌 **[crap4s](https://github.com/tomiwu/crap4s)**<br/>CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI)<br/>`Scala` · ⭐ 0<br/><sub>last push 2026-10-23</sub> |
+| <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | 📌 **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-11</sub> |
+| <a href="https://github.com/tomiwu/mowa"><b>📦 mowa</b></a> | 📌 **[mowa](https://github.com/tomiwu/mowa)**<br/>On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT)<br/>`Swift` · ⭐ 0<br/><sub>last push 2026-10-21</sub> |
 <!-- END:featured -->
-
-#### 🔒 Private automation
-
-| Project | What it does | Highlights |
-|---|---|---|
-| **librus-watch** _(private)_ | Serverless school-gradebook notifier for parents | TypeScript on the Kody platform; 7 watchers (grades, messages, announcements, trips, homework, absences, substitutions) with a silent baseline on first run; Telegram notifications to both parents at 07:00 and 18:00 Warsaw time; Telegram commands (`/librus_check`, `/librus_messages`, `/librus_terminarz`, pause/resume); outbox queue, one-time failure and recovery alerts, behaviour tests against fakes. An AI assistant uses the same connection to summarise school messages. |
 
 ## 🤖 Working with AI agents
 
-I use AI coding agents — **Claude Code** and **Cursor** — as pair programmers, and treat their output like any other contributor's:
+I use AI coding agents — **Claude Code** and **Cursor** — as pair programmers and apply the same review standards to every change:
 
-- 🧩 **Small, focused PRs** — each change does one thing and is reviewed before merge.
-- 📏 **Written standards** — e.g. `docs/CODING_STANDARDS.md`, PRDs and ADRs give the agent the same context a human would get.
-- 🚦 **Hard CI gates** — formatting, linting, warnings-as-errors and complexity/coverage thresholds, so AI-assisted code meets the same bar as hand-written code.
-- 🔁 **Automation everywhere** — this README itself is refreshed every 6 hours by a Scala CLI script in GitHub Actions.
+- 🧩 **Small, focused pull requests:** Each change does one thing and passes review before merge.
+- 📏 **Written engineering standards:** `docs/CODING_STANDARDS.md`, PRDs, and ADRs give agents and humans the same context.
+- 🚦 **Hard CI gates:** Formatting, linting, warnings-as-errors, and complexity/coverage thresholds (`crap4s`, `cargo-crap`) enforce consistent code quality.
+- 🔁 **Automated maintenance:** This README refreshes every 6 hours through a Scala CLI script in GitHub Actions.
 
-<!-- STACK: DO POTWIERDZENIA (to confirm) — edit the icon list below freely -->
 ## 🧰 Stack
 
 <p>
@@ -65,14 +59,14 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
   <img src="https://img.shields.io/badge/fs2-1F6FEB?style=flat-square"/>
   <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=black"/>
   <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
   <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 </p>
-<!-- /STACK -->
 
-#### Languages in my active repos <sub>(auto, by bytes of code)</sub>
+#### Languages in active repositories <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
 <img src="https://img.shields.io/badge/TypeScript-38.7%25-30363d?style=flat-square" />
@@ -99,20 +93,16 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 🚀 Latest releases
 <!-- START:releases -->
-- **call-filter** [e2e-seam-build](https://github.com/tomiwu/call-filter/releases/tag/e2e-seam-build) — 2026-12-08
-- **call-filter** [v0.1.1-smoke](https://github.com/tomiwu/call-filter/releases/tag/v0.1.1-smoke) — 2026-12-07
-- **call-filter** [v0.1.0-smoke](https://github.com/tomiwu/call-filter/releases/tag/v0.1.0-smoke) — 2026-12-07
-- **cemetery-run-demo** [asset-sources-v1](https://github.com/tomiwu/cemetery-run-demo/releases/tag/asset-sources-v1) — 2026-11-26
 - **crap4s** [v0.2.1](https://github.com/tomiwu/crap4s/releases/tag/v0.2.1) — 2026-10-23
 <!-- END:releases -->
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
 - [**klawe-melodie**](https://github.com/tomiwu/klawe-melodie) · `TypeScript` — Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols. _(last push 2026-12-19)_
-- [**automations**](https://github.com/tomiwu/automations) · `TypeScript` _(last push 2026-12-19)_
+- [**automations**](https://github.com/tomiwu/automations) · `TypeScript` — Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase) _(last push 2026-12-19)_
 - [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-18)_
-- [**e1003-firmware**](https://github.com/tomiwu/e1003-firmware) · `Rust` _(last push 2026-12-18)_
-- [**call-filter**](https://github.com/tomiwu/call-filter) · `Kotlin` — Personal call filter / AI secretary for Android (Kotlin + Arrow, offline Vosk STT, Telegram pass messages). Private: handles personal call data. _(last push 2026-12-14)_
+- [**e1003-firmware**](https://github.com/tomiwu/e1003-firmware) · `Rust` — Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch) _(last push 2026-12-18)_
+- [**mirage-lens**](https://github.com/tomiwu/mirage-lens) · `Rust` — Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus). _(last push 2026-12-11)_
 <!-- END:active-repos -->
 
 ## 📊 Stats
