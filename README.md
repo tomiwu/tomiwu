@@ -69,12 +69,13 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in active repositories <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-46.5%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-42.6%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-3.3%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Swift-3.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Scala-1.9%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/JavaScript-1.1%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-49.4%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-39.4%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-3.0%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Swift-2.8%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Scala-1.8%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-1.2%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/JavaScript-1.0%25-30363d?style=flat-square" />
 </p>
 <!-- END:languages -->
 
@@ -85,11 +86,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟢 open | [Add Step 3 toggleable local vision models (Mirage and WiLoR-mini)](https://github.com/tomiwu/klawe-melodie/pull/72) | `tomiwu/klawe-melodie` | 2026-12-21 |
-| 🟢 open | [Add local 3D world model room completion (Variant 2)](https://github.com/tomiwu/klawe-melodie/pull/71) | `tomiwu/klawe-melodie` | 2026-12-20 |
-| 🟢 open | [Add Step 2 toggleable visual input analysis signals](https://github.com/tomiwu/klawe-melodie/pull/70) | `tomiwu/klawe-melodie` | 2026-12-20 |
-| 🟢 open | [Add fast 3D room completion around keyboard (Variant 1)](https://github.com/tomiwu/klawe-melodie/pull/69) | `tomiwu/klawe-melodie` | 2026-12-20 |
-| 🟢 open | [Add toggleable input analysis signals (step 1)](https://github.com/tomiwu/klawe-melodie/pull/68) | `tomiwu/klawe-melodie` | 2026-12-20 |
+| 🟢 open | [Add hand telemetry, offline KPI benchmark, and rigid depth-bias filter](https://github.com/tomiwu/klawe-melodie/pull/83) | `tomiwu/klawe-melodie` | 2026-12-21 |
+| 🟢 open | [Add two-mode MANO mesh vs RGB depth cloud hand comparison](https://github.com/tomiwu/klawe-melodie/pull/75) | `tomiwu/klawe-melodie` | 2026-12-21 |
+| 🟣 merged | [Gate hand visibility, lock hand scan profile, and improve depth-cloud hand fit](https://github.com/tomiwu/klawe-melodie/pull/74) | `tomiwu/klawe-melodie` | 2026-12-21 |
+| 🟢 open | [docs: update README for merged 3D hands and tracking](https://github.com/tomiwu/klawe-melodie/pull/73) | `tomiwu/klawe-melodie` | 2026-12-21 |
+| 🟣 merged | [Add toggleable input analysis signals, local vision models, and 3D room completion](https://github.com/tomiwu/klawe-melodie/pull/72) | `tomiwu/klawe-melodie` | 2026-12-21 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
