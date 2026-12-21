@@ -29,7 +29,7 @@ I focus on small reviewable pull requests, strict CI gates, and measurable code 
 <!-- START:featured -->
 | | |
 |---|---|
-| <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | 📌 **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-20</sub> |
+| <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | 📌 **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-21</sub> |
 | <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | 📌 **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
 | <a href="https://github.com/tomiwu/e1003-firmware"><b>📦 e1003-firmware</b></a> | 📌 **[e1003-firmware](https://github.com/tomiwu/e1003-firmware)**<br/>Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch)<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
 | <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | 📌 **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-19</sub> |
@@ -85,11 +85,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [docs: polish profile README and update profile.conf](https://github.com/tomiwu/tomiwu/pull/1) | `tomiwu/tomiwu` | 2026-12-20 |
-| 🟣 merged | [docs: update README for portfolio review](https://github.com/tomiwu/mowa/pull/64) | `tomiwu/mowa` | 2026-12-20 |
-| 🟣 merged | [docs: update README for portfolio review](https://github.com/tomiwu/mirage-lens/pull/45) | `tomiwu/mirage-lens` | 2026-12-20 |
-| 🟣 merged | [docs: update README for portfolio review](https://github.com/tomiwu/crap4s/pull/100) | `tomiwu/crap4s` | 2026-12-20 |
-| 🟢 open | [Add realistic 3D hands, depth point cloud, and debug depth map](https://github.com/tomiwu/klawe-melodie/pull/67) | `tomiwu/klawe-melodie` | 2026-12-20 |
+| 🟢 open | [Add Step 3 toggleable local vision models (Mirage and WiLoR-mini)](https://github.com/tomiwu/klawe-melodie/pull/72) | `tomiwu/klawe-melodie` | 2026-12-21 |
+| 🟢 open | [Add local 3D world model room completion (Variant 2)](https://github.com/tomiwu/klawe-melodie/pull/71) | `tomiwu/klawe-melodie` | 2026-12-20 |
+| 🟢 open | [Add Step 2 toggleable visual input analysis signals](https://github.com/tomiwu/klawe-melodie/pull/70) | `tomiwu/klawe-melodie` | 2026-12-20 |
+| 🟢 open | [Add fast 3D room completion around keyboard (Variant 1)](https://github.com/tomiwu/klawe-melodie/pull/69) | `tomiwu/klawe-melodie` | 2026-12-20 |
+| 🟢 open | [Add toggleable input analysis signals (step 1)](https://github.com/tomiwu/klawe-melodie/pull/68) | `tomiwu/klawe-melodie` | 2026-12-20 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -101,7 +101,7 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
-- [**klawe-melodie**](https://github.com/tomiwu/klawe-melodie) · `TypeScript` — Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols. _(last push 2026-12-20)_
+- [**klawe-melodie**](https://github.com/tomiwu/klawe-melodie) · `TypeScript` — Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols. _(last push 2026-12-21)_
 - [**mowa**](https://github.com/tomiwu/mowa) · `Swift` — On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT) _(last push 2026-12-20)_
 - [**mirage-lens**](https://github.com/tomiwu/mirage-lens) · `Rust` — Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus). _(last push 2026-12-20)_
 - [**crap4s**](https://github.com/tomiwu/crap4s) · `Scala` — CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI) _(last push 2026-12-20)_
