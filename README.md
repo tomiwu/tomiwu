@@ -30,9 +30,9 @@ I focus on small reviewable pull requests, strict CI gates, and measurable code 
 | | |
 |---|---|
 | <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | 📌 **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-22</sub> |
-| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | 📌 **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
+| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | 📌 **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-22</sub> |
 | <a href="https://github.com/tomiwu/e1003-firmware"><b>📦 e1003-firmware</b></a> | 📌 **[e1003-firmware](https://github.com/tomiwu/e1003-firmware)**<br/>Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch)<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-18</sub> |
-| <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | 📌 **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-19</sub> |
+| <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | 📌 **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-22</sub> |
 | <a href="https://github.com/tomiwu/crap4s"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=crap4s&theme=github_dark&hide_border=true" alt="crap4s" /></a> | 📌 **[crap4s](https://github.com/tomiwu/crap4s)**<br/>CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI)<br/>`Scala` · ⭐ 0<br/><sub>last push 2026-12-20</sub> |
 | <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | 📌 **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-20</sub> |
 | <a href="https://github.com/tomiwu/mowa"><b>📦 mowa</b></a> | 📌 **[mowa](https://github.com/tomiwu/mowa)**<br/>On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT)<br/>`Swift` · ⭐ 0<br/><sub>last push 2026-12-20</sub> |
@@ -69,11 +69,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in active repositories <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-49.4%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-39.4%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-49.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-39.0%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/Shell-3.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Swift-2.8%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Scala-1.8%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Swift-2.7%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Scala-1.7%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/Python-1.2%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/JavaScript-1.0%25-30363d?style=flat-square" />
 </p>
@@ -86,11 +86,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
+| 🟢 open | [activities-watch: read Edusky and Mondo ledgers once a day and save them to the Journal](https://github.com/tomiwu/automations/pull/316) | `tomiwu/automations` | 2026-12-22 |
+| 🟢 open | [effects: 3D spheres, spinning planets and extra 3D visualizations](https://github.com/tomiwu/xmas-tree-leds/pull/176) | `tomiwu/xmas-tree-leds` | 2026-12-22 |
+| 🟣 merged | [activities-watch: read organizer ledgers (ActiveNow first) once a day and save them to the Journal; read-only ./activenow-ledger export](https://github.com/tomiwu/automations/pull/315) | `tomiwu/automations` | 2026-12-22 |
 | 🟢 open | [Add a main camera picker](https://github.com/tomiwu/klawe-melodie/pull/88) | `tomiwu/klawe-melodie` | 2026-12-22 |
 | 🟢 open | [Anchor virtual keyboard and point cloud with black-key 6-DoF pose](https://github.com/tomiwu/klawe-melodie/pull/87) | `tomiwu/klawe-melodie` | 2026-12-22 |
-| 🟢 open | [Add Core ML depth backend and remove active depth rate cap](https://github.com/tomiwu/klawe-melodie/pull/86) | `tomiwu/klawe-melodie` | 2026-12-22 |
-| 🟢 open | [Use rigid hand skeleton, scan-only WiLoR, and tighter cloud calibration](https://github.com/tomiwu/klawe-melodie/pull/85) | `tomiwu/klawe-melodie` | 2026-12-21 |
-| 🟢 open | [Add Instant Hand: 60 Hz hand tracking in a Web Worker](https://github.com/tomiwu/klawe-melodie/pull/84) | `tomiwu/klawe-melodie` | 2026-12-21 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -102,11 +102,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
+- [**automations**](https://github.com/tomiwu/automations) · `TypeScript` — Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase) _(last push 2026-12-22)_
+- [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-22)_
 - [**klawe-melodie**](https://github.com/tomiwu/klawe-melodie) · `TypeScript` — Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols. _(last push 2026-12-22)_
 - [**mowa**](https://github.com/tomiwu/mowa) · `Swift` — On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT) _(last push 2026-12-20)_
 - [**mirage-lens**](https://github.com/tomiwu/mirage-lens) · `Rust` — Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus). _(last push 2026-12-20)_
-- [**crap4s**](https://github.com/tomiwu/crap4s) · `Scala` — CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI) _(last push 2026-12-20)_
-- [**automations**](https://github.com/tomiwu/automations) · `TypeScript` — Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase) _(last push 2026-12-19)_
 <!-- END:active-repos -->
 
 ## 📊 Stats
