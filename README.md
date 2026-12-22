@@ -86,11 +86,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
+| 🟢 open | [Use rigid hand skeleton, scan-only WiLoR, and tighter cloud calibration](https://github.com/tomiwu/klawe-melodie/pull/85) | `tomiwu/klawe-melodie` | 2026-12-21 |
+| 🟢 open | [Add Instant Hand: 60 Hz hand tracking in a Web Worker](https://github.com/tomiwu/klawe-melodie/pull/84) | `tomiwu/klawe-melodie` | 2026-12-21 |
 | 🟢 open | [Add hand telemetry, offline KPI benchmark, and rigid depth-bias filter](https://github.com/tomiwu/klawe-melodie/pull/83) | `tomiwu/klawe-melodie` | 2026-12-21 |
 | 🟢 open | [Add two-mode MANO mesh vs RGB depth cloud hand comparison](https://github.com/tomiwu/klawe-melodie/pull/75) | `tomiwu/klawe-melodie` | 2026-12-21 |
 | 🟣 merged | [Gate hand visibility, lock hand scan profile, and improve depth-cloud hand fit](https://github.com/tomiwu/klawe-melodie/pull/74) | `tomiwu/klawe-melodie` | 2026-12-21 |
-| 🟢 open | [docs: update README for merged 3D hands and tracking](https://github.com/tomiwu/klawe-melodie/pull/73) | `tomiwu/klawe-melodie` | 2026-12-21 |
-| 🟣 merged | [Add toggleable input analysis signals, local vision models, and 3D room completion](https://github.com/tomiwu/klawe-melodie/pull/72) | `tomiwu/klawe-melodie` | 2026-12-21 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
