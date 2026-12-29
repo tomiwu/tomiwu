@@ -85,11 +85,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
+| 🟣 merged | [docs: update README for payment confirmations (28 to 29 Dec)](https://github.com/tomiwu/automations/pull/360) | `tomiwu/automations` | 2026-12-29 |
 | 🟣 merged | [diagnostics: limit the output size of every diagnostic export and put account summaries first](https://github.com/tomiwu/automations/pull/359) | `tomiwu/automations` | 2026-12-29 |
 | 🟣 merged | [payments-watch: add an offline end-to-end test from organizer data to paid confirmation](https://github.com/tomiwu/automations/pull/358) | `tomiwu/automations` | 2026-12-28 |
 | 🟣 merged | [payments-watch: export ZBP QR data for pending bank-transfer payments](https://github.com/tomiwu/automations/pull/357) | `tomiwu/automations` | 2026-12-28 |
 | 🟣 merged | [Payment QR card drawing for the server contract (#342)](https://github.com/tomiwu/e1003-firmware/pull/345) | `tomiwu/e1003-firmware` | 2026-12-28 |
-| 🟣 merged | [librus-watch: route Telegram payment buttons through the existing webhook](https://github.com/tomiwu/automations/pull/356) | `tomiwu/automations` | 2026-12-28 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
