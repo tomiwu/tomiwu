@@ -69,9 +69,9 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 #### Languages in active repositories <sub>(auto, by bytes of code)</sub>
 <!-- START:languages -->
 <p>
-<img src="https://img.shields.io/badge/TypeScript-51.7%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-38.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-2.9%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-52.1%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-37.7%25-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Shell-2.8%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/Swift-2.5%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/Scala-1.6%25-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/Python-1.1%25-30363d?style=flat-square" />
@@ -85,11 +85,11 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 <!-- START:recent-prs -->
 | Status | Pull request | Repository | Opened |
 |---|---|---|---|
-| 🟣 merged | [docs: update README for payment confirmations (28 to 29 Dec)](https://github.com/tomiwu/automations/pull/360) | `tomiwu/automations` | 2026-12-29 |
-| 🟣 merged | [diagnostics: limit the output size of every diagnostic export and put account summaries first](https://github.com/tomiwu/automations/pull/359) | `tomiwu/automations` | 2026-12-29 |
-| 🟣 merged | [payments-watch: add an offline end-to-end test from organizer data to paid confirmation](https://github.com/tomiwu/automations/pull/358) | `tomiwu/automations` | 2026-12-28 |
-| 🟣 merged | [payments-watch: export ZBP QR data for pending bank-transfer payments](https://github.com/tomiwu/automations/pull/357) | `tomiwu/automations` | 2026-12-28 |
-| 🟣 merged | [Payment QR card drawing for the server contract (#342)](https://github.com/tomiwu/e1003-firmware/pull/345) | `tomiwu/e1003-firmware` | 2026-12-28 |
+| 🟣 merged | [Add crap4blood](https://github.com/hashgraph-online/awesome-blood/pull/424) | `hashgraph-online/awesome-blood` | 2026-12-29 |
+| 🟣 merged | [#6: Replace the bootstrap gate with the crap4blood self-check](https://github.com/tomiwu/crap4blood/pull/14) | `tomiwu/crap4blood` | 2026-12-29 |
+| 🟣 merged | [#4: Run bloodwork automatically to measure coverage](https://github.com/tomiwu/crap4blood/pull/13) | `tomiwu/crap4blood` | 2026-12-29 |
+| 🟣 merged | [payments-watch: build transfer QR codes from private organizer transfer profiles](https://github.com/tomiwu/automations/pull/364) | `tomiwu/automations` | 2026-12-29 |
+| 🟣 merged | [#5: Add JSON output and a configurable threshold](https://github.com/tomiwu/crap4blood/pull/12) | `tomiwu/crap4blood` | 2026-12-29 |
 <!-- END:recent-prs -->
 
 ### 🚀 Latest releases
@@ -101,9 +101,9 @@ I use AI coding agents — **Claude Code** and **Cursor** — as pair programmer
 
 ### 📂 Recently active repositories
 <!-- START:active-repos -->
+- [**crap4blood**](https://github.com/tomiwu/crap4blood) · `TypeScript` — CRAP score tool for the Blood programming language _(last push 2026-12-29)_
 - [**automations**](https://github.com/tomiwu/automations) · `TypeScript` — Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase) _(last push 2026-12-29)_
 - [**e1003-firmware**](https://github.com/tomiwu/e1003-firmware) · `Rust` — Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch) _(last push 2026-12-28)_
-- [**crap4blood**](https://github.com/tomiwu/crap4blood) · `TypeScript` — CRAP score tool for the Blood programming language _(last push 2026-12-27)_
 - [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-27)_
 - [**streamdeck-status**](https://github.com/tomiwu/streamdeck-status) · `TypeScript` — Live Grok Bot status and Handy push-to-talk daemon for Elgato Stream Deck without official Elgato software. _(last push 2026-12-23)_
 <!-- END:active-repos -->
