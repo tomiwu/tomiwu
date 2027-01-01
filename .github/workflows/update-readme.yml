@@ -2,29 +2,57 @@ name: Update README
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6 hours
+    # Every hour at minute 23. Minute 0 is the busiest time, so this schedule avoids it.
+    # GitHub does not guarantee scheduled runs. It can delay a run or drop it at high load.
+    # The old 6-hour schedule ran only about 2 times a day. Expect fewer than 24 runs a day.
+    # GitHub also disables schedules in a public repository after 60 days without activity.
+    - cron: "23 * * * *"
+  # Start a run manually from the Actions tab.
   workflow_dispatch:
+  # Start a run from a different repository or script, for example after a release.
+  # The caller needs a token with write access to the contents of this repository:
+  #   gh api repos/tomiwu/tomiwu/dispatches -f event_type=refresh-readme
+  repository_dispatch:
+    types: [refresh-readme]
+  # Refresh immediately after a change to the generator or its configuration.
+  push:
+    branches: [main]
+    paths:
+      - profile.conf
+      - scripts/**
+      - .github/workflows/update-readme.yml
 
 permissions:
   contents: write
 
+# Only one run can write at a time.
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
 jobs:
   readme:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Use the latest main, also when this run waited for a different run.
+          ref: main
       - uses: VirtusLab/scala-cli-setup@v1
         with:
           jvm: temurin:21
-      - name: Refresh README sections
+      - name: Refresh README sections and cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: scala-cli run scripts/UpdateReadme.scala -- README.md
       - name: Commit if changed
         run: |
-          if git diff --quiet README.md; then echo "No changes"; exit 0; fi
+          # Stage first. Then the check also finds new and deleted SVG files.
+          git add -A README.md assets
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore: daily README refresh"
-          git push
-
+          git commit -m "chore: refresh README"
+          git pull --rebase origin main
+          git push origin HEAD:main
