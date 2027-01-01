@@ -1,119 +1,85 @@
-<img width="100%" src="assets/banner.svg" alt="Tomasz Wujec · Scala developer" />
+<img width="100%" src="assets/banner.svg" alt="Tomasz Wujec. Scala developer, functional programming, 12+ years.">
 
-<p align="center">
-  <a href="mailto:wujec.tomasz@gmail.com"><img src="https://img.shields.io/badge/Email-wujec.tomasz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/tomasz-wujec-86633148/"><img src="https://img.shields.io/badge/LinkedIn-Tomasz%20Wujec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Open%20to%20work-remote%20%C2%B7%20B2B%20%2F%20UoP-2ea44f?style=for-the-badge"/>
-</p>
+**[Email](mailto:wujec.tomasz@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/tomasz-wujec-86633148/)** · Open to work
 
-## 👋 About me
+## About me
 
-I am a **Scala developer with 12+ years of experience** building backend systems — asynchronous, concurrent, and streaming services.
-Recent public projects include developer tooling for **Scala 3**, embedded and desktop software in **Rust**, an on-device dictation keyboard for **iOS**, and serverless **TypeScript** automations.
-I prefer **functional programming** and statically typed languages, with type-driven design that catches errors at compile time. **ZIO** is my primary effect library.
-I focus on small reviewable pull requests, strict CI gates, and measurable code quality.
+I am a **Scala developer with 12+ years of experience**. I build backend systems: asynchronous, concurrent, and streaming services.
 
-## 🟢 Open to work
+- I prefer **functional programming** and statically typed languages. Type-driven design catches errors at compile time. **ZIO** is my primary effect library.
+- My recent public projects include developer tooling for **Scala 3**, embedded and desktop software in **Rust**, an on-device dictation keyboard for **iOS**, and serverless **TypeScript** automations.
+- I focus on small reviewable pull requests, strict CI gates, and measurable code quality.
 
-| What | Details |
-|---|---|
-| **Mode** | 100% remote |
-| **Contract** | B2B or employment contract (UoP) |
-| **Focus** | Scala backend, streaming, developer tooling |
-| **Contact** | [wujec.tomasz@gmail.com](mailto:wujec.tomasz@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tomasz-wujec-86633148/) |
+## Open to work
 
-## 🔨 Featured projects
+- **Mode:** 100% remote
+- **Contract:** B2B or employment contract (UoP)
+- **Focus:** Scala backend, streaming, developer tooling
+- **Contact:** [wujec.tomasz@gmail.com](mailto:wujec.tomasz@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tomasz-wujec-86633148/)
 
-<sub>Generated automatically from active public repositories (configured in <a href="profile.conf">profile.conf</a>).</sub>
+## Featured projects
 
 <!-- START:featured -->
-| | |
-|---|---|
-| <a href="https://github.com/tomiwu/klawe-melodie"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=klawe-melodie&theme=github_dark&hide_border=true" alt="klawe-melodie" /></a> | 📌 **[klawe-melodie](https://github.com/tomiwu/klawe-melodie)**<br/>Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols.<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-22</sub> |
-| <a href="https://github.com/tomiwu/xmas-tree-leds"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=xmas-tree-leds&theme=github_dark&hide_border=true" alt="xmas-tree-leds" /></a> | 📌 **[xmas-tree-leds](https://github.com/tomiwu/xmas-tree-leds)**<br/>Standalone ESP32 Christmas tree light controller in Rust<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-27</sub> |
-| <a href="https://github.com/tomiwu/e1003-firmware"><b>📦 e1003-firmware</b></a> | 📌 **[e1003-firmware](https://github.com/tomiwu/e1003-firmware)**<br/>Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch)<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-28</sub> |
-| <a href="https://github.com/tomiwu/automations"><b>📦 automations</b></a> | 📌 **[automations](https://github.com/tomiwu/automations)**<br/>Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase)<br/>`TypeScript` · ⭐ 0<br/><sub>last push 2026-12-31</sub> |
-| <a href="https://github.com/tomiwu/crap4s"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=crap4s&theme=github_dark&hide_border=true" alt="crap4s" /></a> | 📌 **[crap4s](https://github.com/tomiwu/crap4s)**<br/>CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI)<br/>`Scala` · ⭐ 0<br/><sub>last push 2026-12-20</sub> |
-| <a href="https://github.com/tomiwu/mirage-lens"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=tomiwu&repo=mirage-lens&theme=github_dark&hide_border=true" alt="mirage-lens" /></a> | 📌 **[mirage-lens](https://github.com/tomiwu/mirage-lens)**<br/>Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus).<br/>`Rust` · ⭐ 0<br/><sub>last push 2026-12-20</sub> |
-| <a href="https://github.com/tomiwu/mowa"><b>📦 mowa</b></a> | 📌 **[mowa](https://github.com/tomiwu/mowa)**<br/>On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT)<br/>`Swift` · ⭐ 0<br/><sub>last push 2026-12-20</sub> |
+<p>
+<a href="https://github.com/tomiwu/klawe-melodie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/klawe-melodie-dark.svg"><img width="400" src="assets/cards/klawe-melodie-light.svg" alt="klawe-melodie: Klawe Melodie: learn songs on a piano with falling colored notes (Web MIDI). First set: Polish Christmas carols."></picture></a>
+<a href="https://github.com/tomiwu/xmas-tree-leds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/xmas-tree-leds-dark.svg"><img width="400" src="assets/cards/xmas-tree-leds-light.svg" alt="xmas-tree-leds: Standalone ESP32 Christmas tree light controller in Rust"></picture></a>
+<a href="https://github.com/tomiwu/e1003-firmware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/e1003-firmware-dark.svg"><img width="400" src="assets/cards/e1003-firmware-light.svg" alt="e1003-firmware: Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch)"></picture></a>
+<a href="https://github.com/tomiwu/automations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/automations-dark.svg"><img width="400" src="assets/cards/automations-light.svg" alt="automations: Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase)"></picture></a>
+<a href="https://github.com/tomiwu/crap4s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/crap4s-dark.svg"><img width="400" src="assets/cards/crap4s-light.svg" alt="crap4s: CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI)"></picture></a>
+<a href="https://github.com/tomiwu/mirage-lens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mirage-lens-dark.svg"><img width="400" src="assets/cards/mirage-lens-light.svg" alt="mirage-lens: Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus)."></picture></a>
+<a href="https://github.com/tomiwu/mowa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mowa-dark.svg"><img width="804" src="assets/cards/mowa-light.svg" alt="mowa: On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT)"></picture></a>
+</p>
 <!-- END:featured -->
 
-## 🤖 Working with AI agents
+## New and recently active
 
-I use AI coding agents — **Claude Code** and **Cursor** — as pair programmers and apply the same review standards to every change:
-
-- 🧩 **Small, focused pull requests:** Each change does one thing and passes review before merge.
-- 📏 **Written engineering standards:** `docs/CODING_STANDARDS.md`, PRDs, and ADRs give agents and humans the same context.
-- 🚦 **Hard CI gates:** Formatting, linting, warnings-as-errors, and complexity/coverage thresholds (`crap4s`, `cargo-crap`) enforce consistent code quality.
-- 🔁 **Automated maintenance:** This README refreshes every 6 hours through a Scala CLI script in GitHub Actions.
-
-## 🧰 Stack
-
+<!-- START:automatic -->
 <p>
-  <img src="https://img.shields.io/badge/Scala%203-DC322F?style=flat-square&logo=scala&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ZIO-0B4F8A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Functional%20programming-5C2D91?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Scala%20CLI-DC322F?style=flat-square&logo=scala&logoColor=white"/>
-  <img src="https://img.shields.io/badge/sbt-380D09?style=flat-square&logo=scala&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Mill-4B4B4B?style=flat-square"/>
-  <img src="https://img.shields.io/badge/fs2-1F6FEB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<a href="https://github.com/tomiwu/actors4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/actors4blood-dark.svg"><img width="400" src="assets/cards/actors4blood-light.svg" alt="actors4blood: Actor library for the Blood programming language"></picture></a>
+<a href="https://github.com/tomiwu/crap4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/crap4blood-dark.svg"><img width="400" src="assets/cards/crap4blood-light.svg" alt="crap4blood: CRAP score tool for the Blood programming language"></picture></a>
+<a href="https://github.com/tomiwu/streamdeck-status"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/streamdeck-status-dark.svg"><img width="400" src="assets/cards/streamdeck-status-light.svg" alt="streamdeck-status: Live Grok Bot status and Handy push-to-talk daemon for Elgato Stream Deck without official Elgato software."></picture></a>
+<a href="https://github.com/tomiwu/image-token-saver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/image-token-saver-dark.svg"><img width="400" src="assets/cards/image-token-saver-light.svg" alt="image-token-saver: Deterministic image reducer (MCP server) that cuts LLM image tokens before analysis"></picture></a>
 </p>
+<!-- END:automatic -->
 
-#### Languages in active repositories <sub>(auto, by bytes of code)</sub>
+## Working with AI agents
+
+I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I apply the same review standards to every change.
+
+- **Small, focused pull requests.** Each change does one thing and passes review before merge.
+- **Written engineering standards.** `docs/CODING_STANDARDS.md`, PRDs, and ADRs give agents and humans the same context.
+- **Hard CI gates.** Formatting, linting, warnings-as-errors, and complexity and coverage thresholds (`crap4s`, `cargo-crap`) enforce consistent code quality.
+- **Automated maintenance.** A Scala CLI script in GitHub Actions refreshes this README. The schedule is hourly, but GitHub can delay a run.
+
+## Stack
+
+| | |
+|---|---|
+| **Scala** | Scala 3 · ZIO · fs2 · Functional programming · Scala CLI · sbt · Mill |
+| **Other languages** | Rust · Swift · SwiftUI · TypeScript |
+| **Platform** | Apache Kafka · Kubernetes · GitHub Actions |
+
+<sub>Languages in the repositories on this page, by bytes of code:</sub><br>
 <!-- START:languages -->
-<p>
-<img src="https://img.shields.io/badge/TypeScript-53.0%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-36.9%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Shell-2.8%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Swift-2.5%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Scala-1.6%25-30363d?style=flat-square" />
-<img src="https://img.shields.io/badge/Python-1.0%25-30363d?style=flat-square" />
-</p>
+<sub>TypeScript 55% · Rust 34% · Shell 3% · Swift 2% · JavaScript 2% · Python 2% · Scala 1%</sub>
 <!-- END:languages -->
 
-## 📡 Live activity
-<sub>Updated every 6 hours by <a href=".github/workflows/update-readme.yml">GitHub Actions</a> · <a href="scripts/UpdateReadme.scala">scripts/UpdateReadme.scala</a></sub>
+## Latest activity
 
-### 🔀 Latest pull requests
 <!-- START:recent-prs -->
-| Status | Pull request | Repository | Opened |
+| Pull request | Repository | Status | Opened |
 |---|---|---|---|
-| 🟣 merged | [docs: update README for reliable runs (30 to 31 Dec)](https://github.com/tomiwu/automations/pull/380) | `tomiwu/automations` | 2026-12-31 |
-| 🟣 merged | [payments-watch dashboard: log a sanitized error class and stage when the app returns 503](https://github.com/tomiwu/automations/pull/379) | `tomiwu/automations` | 2026-12-31 |
-| 🟣 merged | [librus-watch: one later recovery run after a Librus login timeout](https://github.com/tomiwu/automations/pull/378) | `tomiwu/automations` | 2026-12-31 |
-| 🟣 merged | [activities-watch Edusky ledger: read date objects, record nested date field classes, retry a failed ledger at the next run](https://github.com/tomiwu/automations/pull/377) | `tomiwu/automations` | 2026-12-31 |
-| 🟣 merged | [payments-watch ./stored-payments: include payments without a due date (balance-only debt)](https://github.com/tomiwu/automations/pull/373) | `tomiwu/automations` | 2026-12-30 |
+| [Use Claude Opus 5.6 as the loop implementer](https://github.com/tomiwu/crap4blood/pull/41) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;01 |
+| [#26: Automate dependency updates for Blood, bloodwork, Actions and npm](https://github.com/tomiwu/crap4blood/pull/38) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;01 |
+| [Add the Kolęda loop effect kmb](https://github.com/tomiwu/xmas-tree-leds/pull/185) | `tomiwu/xmas-tree-leds` | Merged | 2027&#8209;01&#8209;01 |
+| [Restore the last show after a restart and show the reset reason](https://github.com/tomiwu/xmas-tree-leds/pull/183) | `tomiwu/xmas-tree-leds` | Merged | 2027&#8209;01&#8209;01 |
+| [docs: update README for reliable runs (30 to 31 Dec)](https://github.com/tomiwu/automations/pull/380) | `tomiwu/automations` | Merged | 2026&#8209;12&#8209;31 |
 <!-- END:recent-prs -->
 
-### 🚀 Latest releases
+**Latest releases**
+
 <!-- START:releases -->
-- **crap4s** [v0.2.1](https://github.com/tomiwu/crap4s/releases/tag/v0.2.1) — 2026-10-23
-- **crap4s** [v0.2.0](https://github.com/tomiwu/crap4s/releases/tag/v0.2.0) — 2026-10-23
-- **crap4s** [v0.1.0](https://github.com/tomiwu/crap4s/releases/tag/v0.1.0) — 2026-10-20
+- **crap4s** [v0.2.1](https://github.com/tomiwu/crap4s/releases/tag/v0.2.1), 2026-10-23
 <!-- END:releases -->
 
-### 📂 Recently active repositories
-<!-- START:active-repos -->
-- [**automations**](https://github.com/tomiwu/automations) · `TypeScript` — Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase) _(last push 2026-12-31)_
-- [**crap4blood**](https://github.com/tomiwu/crap4blood) · `TypeScript` — CRAP score tool for the Blood programming language _(last push 2026-12-29)_
-- [**e1003-firmware**](https://github.com/tomiwu/e1003-firmware) · `Rust` — Rust firmware for the Seeed reTerminal E1003 10.3-inch e-paper display (ESP32-S3, IT8951, touch) _(last push 2026-12-28)_
-- [**xmas-tree-leds**](https://github.com/tomiwu/xmas-tree-leds) · `Rust` — Standalone ESP32 Christmas tree light controller in Rust _(last push 2026-12-27)_
-- [**streamdeck-status**](https://github.com/tomiwu/streamdeck-status) · `TypeScript` — Live Grok Bot status and Handy push-to-talk daemon for Elgato Stream Deck without official Elgato software. _(last push 2026-12-23)_
-<!-- END:active-repos -->
-
-## 📊 Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tomiwu&show_icons=true&theme=github_dark&hide_border=true&hide=stars,contribs&hide_rank=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=tomiwu&theme=github-dark-blue&hide_border=true" />
-</p>
-
-
-<img width="100%" src="assets/footer.svg" alt="" />
+<sub>[GitHub Actions](.github/workflows/update-readme.yml) runs [UpdateReadme.scala](scripts/UpdateReadme.scala) on an hourly schedule. GitHub can delay a run. [profile.conf](profile.conf) controls the project lists.</sub>
