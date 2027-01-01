@@ -35,10 +35,10 @@ I am a **Scala developer with 12+ years of experience**. I build backend systems
 
 <!-- START:automatic -->
 <p>
+<a href="https://github.com/tomiwu/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/actions-dark.svg"><img width="400" src="assets/cards/actions-light.svg" alt="actions: Common reusable GitHub Actions workflows and composite actions for tomiwu projects"></picture></a>
 <a href="https://github.com/tomiwu/actors4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/actors4blood-dark.svg"><img width="400" src="assets/cards/actors4blood-light.svg" alt="actors4blood: Actor library for the Blood programming language"></picture></a>
+<a href="https://github.com/tomiwu/miasteczko"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/miasteczko-dark.svg"><img width="400" src="assets/cards/miasteczko-light.svg" alt="miasteczko: Cute low-poly 3D anime town browser game (Polish UI)."></picture></a>
 <a href="https://github.com/tomiwu/crap4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/crap4blood-dark.svg"><img width="400" src="assets/cards/crap4blood-light.svg" alt="crap4blood: CRAP score tool for the Blood programming language"></picture></a>
-<a href="https://github.com/tomiwu/streamdeck-status"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/streamdeck-status-dark.svg"><img width="400" src="assets/cards/streamdeck-status-light.svg" alt="streamdeck-status: Live Grok Bot status and Handy push-to-talk daemon for Elgato Stream Deck without official Elgato software."></picture></a>
-<a href="https://github.com/tomiwu/image-token-saver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/image-token-saver-dark.svg"><img width="400" src="assets/cards/image-token-saver-light.svg" alt="image-token-saver: Deterministic image reducer (MCP server) that cuts LLM image tokens before analysis"></picture></a>
 </p>
 <!-- END:automatic -->
 
@@ -61,7 +61,7 @@ I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I a
 
 <sub>Languages in the repositories on this page, by bytes of code:</sub><br>
 <!-- START:languages -->
-<sub>TypeScript 55% · Rust 34% · Shell 3% · Swift 2% · JavaScript 2% · Python 2% · Scala 1%</sub>
+<sub>TypeScript 55% · Rust 34% · Shell 3% · Swift 2% · Python 2% · Scala 1%</sub>
 <!-- END:languages -->
 
 ## Latest activity
@@ -69,11 +69,11 @@ I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I a
 <!-- START:recent-prs -->
 | Pull request | Repository | Status | Opened |
 |---|---|---|---|
-| [Use Claude Opus 5.6 as the loop implementer](https://github.com/tomiwu/crap4blood/pull/41) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;01 |
-| [#26: Automate dependency updates for Blood, bloodwork, Actions and npm](https://github.com/tomiwu/crap4blood/pull/38) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;01 |
-| [Add the Kolęda loop effect kmb](https://github.com/tomiwu/xmas-tree-leds/pull/185) | `tomiwu/xmas-tree-leds` | Merged | 2027&#8209;01&#8209;01 |
-| [Restore the last show after a restart and show the reset reason](https://github.com/tomiwu/xmas-tree-leds/pull/183) | `tomiwu/xmas-tree-leds` | Merged | 2027&#8209;01&#8209;01 |
-| [docs: update README for reliable runs (30 to 31 Dec)](https://github.com/tomiwu/automations/pull/380) | `tomiwu/automations` | Merged | 2026&#8209;12&#8209;31 |
+| [#6: Core: lifecycle, watch, and supervision of declared errors](https://github.com/tomiwu/actors4blood/pull/27) | `tomiwu/actors4blood` | Merged | 2027&#8209;01&#8209;01 |
+| [#66: Add a release workflow and changelog](https://github.com/tomiwu/crap4blood/pull/75) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;01 |
+| [#9: Scala reusable CI workflow with crap4s (crap-threshold default 6)](https://github.com/tomiwu/actions/pull/29) | `tomiwu/actions` | Merged | 2027&#8209;01&#8209;01 |
+| [Upgrade the character 3D model to match the concept art (#39)](https://github.com/tomiwu/miasteczko/pull/52) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;01 |
+| [#8: Daily Sandcastle stale-work check (reusable scheduled workflow)](https://github.com/tomiwu/actions/pull/28) | `tomiwu/actions` | Merged | 2027&#8209;01&#8209;01 |
 <!-- END:recent-prs -->
 
 **Latest releases**
