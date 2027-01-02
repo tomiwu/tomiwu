@@ -70,11 +70,11 @@ I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I a
 <!-- START:recent-prs -->
 | Pull request | Repository | Status | Opened |
 |---|---|---|---|
+| [#35: Design: v0.2 contracts for streams, network adapters and agents, compiling stubs, TLA+ model of stream backpressure and cancellation](https://github.com/tomiwu/actors4blood/pull/52) | `tomiwu/actors4blood` | Open | 2027&#8209;01&#8209;02 |
 | [#14: Python reusable CI workflow with a CRAP gate](https://github.com/tomiwu/actions/pull/35) | `tomiwu/actions` | Open | 2027&#8209;01&#8209;02 |
 | [Buy clothes and verify the full MVP path (#15)](https://github.com/tomiwu/miasteczko/pull/67) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
 | [docs: add configurable due days to README](https://github.com/tomiwu/automations/pull/385) | `tomiwu/automations` | Merged | 2027&#8209;01&#8209;02 |
 | [#13: Swift reusable CI workflow with a CRAP gate](https://github.com/tomiwu/actions/pull/34) | `tomiwu/actions` | Merged | 2027&#8209;01&#8209;02 |
-| [Try on clothes and wear an owned outfit in the shop (#14)](https://github.com/tomiwu/miasteczko/pull/62) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
 <!-- END:recent-prs -->
 
 **Latest releases**
