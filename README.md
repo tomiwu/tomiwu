@@ -27,7 +27,8 @@ I am a **Scala developer with 12+ years of experience**. I build backend systems
 <a href="https://github.com/tomiwu/automations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/automations-dark.svg"><img width="400" src="assets/cards/automations-light.svg" alt="automations: Generic watchers and Telegram notifications for school and activity apps (TypeScript, Supabase)"></picture></a>
 <a href="https://github.com/tomiwu/crap4s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/crap4s-dark.svg"><img width="400" src="assets/cards/crap4s-light.svg" alt="crap4s: CRAP score, cyclomatic complexity and coverage for Scala 3 (TASTy + Scala CLI)"></picture></a>
 <a href="https://github.com/tomiwu/mirage-lens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mirage-lens-dark.svg"><img width="400" src="assets/cards/mirage-lens-light.svg" alt="mirage-lens: Live desktop viewer for the Mirage vision model: RTSP video in, masks, boxes, OCR and form answers out (Rust, egui, Cactus)."></picture></a>
-<a href="https://github.com/tomiwu/mowa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mowa-dark.svg"><img width="804" src="assets/cards/mowa-light.svg" alt="mowa: On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT)"></picture></a>
+<a href="https://github.com/tomiwu/mowa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mowa-dark.svg"><img width="400" src="assets/cards/mowa-light.svg" alt="mowa: On-device Polish and English dictation app and keyboard for iOS (Swift, SwiftUI, Parakeet TDT)"></picture></a>
+<a href="https://github.com/tomiwu/crap4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/crap4blood-dark.svg"><img width="400" src="assets/cards/crap4blood-light.svg" alt="crap4blood: CI tool for the Blood language: CRAP scores from code complexity and test coverage"></picture></a>
 </p>
 <!-- END:featured -->
 
@@ -35,10 +36,10 @@ I am a **Scala developer with 12+ years of experience**. I build backend systems
 
 <!-- START:automatic -->
 <p>
-<a href="https://github.com/tomiwu/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/actions-dark.svg"><img width="400" src="assets/cards/actions-light.svg" alt="actions: Common reusable GitHub Actions workflows and composite actions for tomiwu projects"></picture></a>
-<a href="https://github.com/tomiwu/actors4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/actors4blood-dark.svg"><img width="400" src="assets/cards/actors4blood-light.svg" alt="actors4blood: Actor library for the Blood programming language"></picture></a>
-<a href="https://github.com/tomiwu/miasteczko"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/miasteczko-dark.svg"><img width="400" src="assets/cards/miasteczko-light.svg" alt="miasteczko: Cute low-poly 3D anime town browser game (Polish UI)."></picture></a>
-<a href="https://github.com/tomiwu/crap4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/crap4blood-dark.svg"><img width="400" src="assets/cards/crap4blood-light.svg" alt="crap4blood: CRAP score tool for the Blood programming language"></picture></a>
+<a href="https://github.com/tomiwu/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/actions-dark.svg"><img width="400" src="assets/cards/actions-light.svg" alt="actions: Reusable GitHub Actions workflows and actions for many languages, with shared CI checks and releases"></picture></a>
+<a href="https://github.com/tomiwu/actors4blood"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/actors4blood-dark.svg"><img width="400" src="assets/cards/actors4blood-light.svg" alt="actors4blood: Typed Blood actor library with bounded mailboxes, error supervision and parallel tasks"></picture></a>
+<a href="https://github.com/tomiwu/miasteczko"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/miasteczko-dark.svg"><img width="400" src="assets/cards/miasteczko-light.svg" alt="miasteczko: Low-poly 3D browser game in TypeScript: create a character and explore a small town"></picture></a>
+<a href="https://github.com/tomiwu/streamdeck-status"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/streamdeck-status-dark.svg"><img width="400" src="assets/cards/streamdeck-status-light.svg" alt="streamdeck-status: macOS daemon that shows live AI agent status on a Stream Deck and adds push-to-talk dictation"></picture></a>
 </p>
 <!-- END:automatic -->
 
@@ -61,7 +62,7 @@ I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I a
 
 <sub>Languages in the repositories on this page, by bytes of code:</sub><br>
 <!-- START:languages -->
-<sub>TypeScript 55% · Rust 33% · Shell 3% · Python 3% · Swift 2% · Scala 1%</sub>
+<sub>TypeScript 57% · Rust 31% · Shell 3% · Python 3% · Swift 2% · Scala 1%</sub>
 <!-- END:languages -->
 
 ## Latest activity
@@ -69,11 +70,11 @@ I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I a
 <!-- START:recent-prs -->
 | Pull request | Repository | Status | Opened |
 |---|---|---|---|
-| [#10: Testkit: probes and deterministic runs](https://github.com/tomiwu/actors4blood/pull/30) | `tomiwu/actors4blood` | Merged | 2027&#8209;01&#8209;02 |
-| [Play calm music and keep a mute control on every screen (#16)](https://github.com/tomiwu/miasteczko/pull/57) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
-| [Walk by mouse or arrow keys with a camera behind the character (#8)](https://github.com/tomiwu/miasteczko/pull/56) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
-| [#9: Core: codec interface with JSON codec](https://github.com/tomiwu/actors4blood/pull/29) | `tomiwu/actors4blood` | Merged | 2027&#8209;01&#8209;02 |
-| [#74: Add an animated terminal demo of the CLI to the README](https://github.com/tomiwu/crap4blood/pull/77) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;02 |
+| [#14: Python reusable CI workflow with a CRAP gate](https://github.com/tomiwu/actions/pull/35) | `tomiwu/actions` | Open | 2027&#8209;01&#8209;02 |
+| [Buy clothes and verify the full MVP path (#15)](https://github.com/tomiwu/miasteczko/pull/67) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
+| [docs: add configurable due days to README](https://github.com/tomiwu/automations/pull/385) | `tomiwu/automations` | Merged | 2027&#8209;01&#8209;02 |
+| [#13: Swift reusable CI workflow with a CRAP gate](https://github.com/tomiwu/actions/pull/34) | `tomiwu/actions` | Merged | 2027&#8209;01&#8209;02 |
+| [Try on clothes and wear an owned outfit in the shop (#14)](https://github.com/tomiwu/miasteczko/pull/62) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
 <!-- END:recent-prs -->
 
 **Latest releases**

@@ -3,8 +3,8 @@
   <text x="20" y="33" font-size="17" font-weight="600" fill="#0969da">miasteczko</text>
   <rect x="336" y="18" width="44" height="20" rx="10" fill="none" stroke="#1a7f37"/>
   <text x="358" y="32" text-anchor="middle" font-size="11" font-weight="600" fill="#1a7f37">NEW</text>
-  <text x="20" y="59" font-size="13.5" fill="#1f2328">Cute low-poly 3D anime town browser game (Polish</text>
-  <text x="20" y="79" font-size="13.5" fill="#1f2328">UI).</text>
+  <text x="20" y="59" font-size="13.5" fill="#1f2328">Low-poly 3D browser game in TypeScript: create a</text>
+  <text x="20" y="79" font-size="13.5" fill="#1f2328">character and explore a small town</text>
   <circle cx="25" cy="124" r="5" fill="#3178c6"/>
   <text x="37" y="128" font-size="12" fill="#59636e">TypeScript</text>
   <text x="380" y="128" text-anchor="end" font-size="12" fill="#59636e">Last push 2027-01-02</text>
