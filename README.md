@@ -61,7 +61,7 @@ I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I a
 
 <sub>Languages in the repositories on this page, by bytes of code:</sub><br>
 <!-- START:languages -->
-<sub>TypeScript 55% · Rust 34% · Shell 3% · Swift 2% · Python 2% · Scala 1%</sub>
+<sub>TypeScript 55% · Rust 33% · Shell 3% · Python 3% · Swift 2% · Scala 1%</sub>
 <!-- END:languages -->
 
 ## Latest activity
@@ -69,16 +69,17 @@ I use AI coding agents, **Claude Code** and **Cursor**, as pair programmers. I a
 <!-- START:recent-prs -->
 | Pull request | Repository | Status | Opened |
 |---|---|---|---|
-| [#6: Core: lifecycle, watch, and supervision of declared errors](https://github.com/tomiwu/actors4blood/pull/27) | `tomiwu/actors4blood` | Merged | 2027&#8209;01&#8209;01 |
-| [#66: Add a release workflow and changelog](https://github.com/tomiwu/crap4blood/pull/75) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;01 |
-| [#9: Scala reusable CI workflow with crap4s (crap-threshold default 6)](https://github.com/tomiwu/actions/pull/29) | `tomiwu/actions` | Merged | 2027&#8209;01&#8209;01 |
-| [Upgrade the character 3D model to match the concept art (#39)](https://github.com/tomiwu/miasteczko/pull/52) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;01 |
-| [#8: Daily Sandcastle stale-work check (reusable scheduled workflow)](https://github.com/tomiwu/actions/pull/28) | `tomiwu/actions` | Merged | 2027&#8209;01&#8209;01 |
+| [#10: Testkit: probes and deterministic runs](https://github.com/tomiwu/actors4blood/pull/30) | `tomiwu/actors4blood` | Merged | 2027&#8209;01&#8209;02 |
+| [Play calm music and keep a mute control on every screen (#16)](https://github.com/tomiwu/miasteczko/pull/57) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
+| [Walk by mouse or arrow keys with a camera behind the character (#8)](https://github.com/tomiwu/miasteczko/pull/56) | `tomiwu/miasteczko` | Merged | 2027&#8209;01&#8209;02 |
+| [#9: Core: codec interface with JSON codec](https://github.com/tomiwu/actors4blood/pull/29) | `tomiwu/actors4blood` | Merged | 2027&#8209;01&#8209;02 |
+| [#74: Add an animated terminal demo of the CLI to the README](https://github.com/tomiwu/crap4blood/pull/77) | `tomiwu/crap4blood` | Merged | 2027&#8209;01&#8209;02 |
 <!-- END:recent-prs -->
 
 **Latest releases**
 
 <!-- START:releases -->
+- **crap4blood** [v0.1.0](https://github.com/tomiwu/crap4blood/releases/tag/v0.1.0), 2027-01-02
 - **crap4s** [v0.2.1](https://github.com/tomiwu/crap4s/releases/tag/v0.2.1), 2026-10-23
 <!-- END:releases -->
 
